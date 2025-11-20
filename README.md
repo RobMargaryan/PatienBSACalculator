@@ -79,5 +79,3 @@ Or open the solution in Visual Studio and press `F5`.
 Click the **View Assignments** button to see:
 - **Assignment 1**: Patients older than 18 with SiteID > 0
 - **Assignment 2**: Patients grouped by SiteID
-
-## Project Structure
