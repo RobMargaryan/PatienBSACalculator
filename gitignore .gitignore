@@ -1,0 +1,65 @@
+# -------------------------------
+# Visual Studio / .NET Project
+# -------------------------------
+
+# Build folders
+bin/
+obj/
+
+# Visual Studio workspace settings
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider IDE
+.idea/
+*.iml
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# NuGet packages
+*.nupkg
+packages/
+# The packages folder can be ignored because it will be restored
+
+# Publish output
+*.Publish.xml
+publish/
+
+# Visual Studio Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# SQL Server files (optional)
+*.mdf
+*.ldf
+
+# Windows thumbnail cache / system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# User-specific files
+*.pidb
+*.sdf
+*.sqlite
+*.sqlite3
+
+# OS generated files
+.DS_Store
+*.swp
+
+# -------------------------------
+# Keep your source and scripts
+# -------------------------------
+!scripts/
+!docs/
